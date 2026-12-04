@@ -20,15 +20,16 @@ def _do() -> None:
         print(
             """You should add in your Renovate configuration
     {
-      fileMatch: ['^ci/dpkg-versions.yaml$'],
+      customType: 'regex',
+      managerFilePatterns: ['/^ci/dpkg-versions.yaml$/'],
       matchStrings: [" *(?<depName>[^'\\s]+): '?(?<currentValue>[^'\\s/]*[0-9][^'\\s/]*)'?"],
       datasourceTemplate: 'repology',
       versioningTemplate: 'loose',
     },
-in your regexManagers and:
+in your customManagers and:
     /** Update dpkg versions at any time */
     {
-      matchPaths: ['ci/dpkg-versions.yaml'],
+      matchFileNames: ['ci/dpkg-versions.yaml'],
       schedule: ['at any time'],
       groupName: 'dpkg',
       automerge: true,
