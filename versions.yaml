@@ -6,7 +6,7 @@ astral-sh/ruff-pre-commit: v0.17.6 # github-tags
 prospector-dev/prospector: v1.20.1 # github-tags
 prospector-profile-duplicated: 1.12.0 # pypi
 prospector-profile-utils: 1.27.0 # pypi
-pylint: 4.1.4 # pypi
+pylint: 4.1.5 # pypi
 ruff: 0.17.6 # pypi
 sbrunner/python-versions-hook: 1.7.0 # github-tags
 tag-publish: 1.4.4 # pypi
