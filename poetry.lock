@@ -2,26 +2,26 @@
 
 [[package]]
 name = "annotated-types"
-version = "0.8.0"
+version = "0.9.0"
 description = "Reusable constraint types to use with typing.Annotated"
 optional = false
-python-versions = ">=3.10"
+python-versions = ">=3.11"
 groups = ["main"]
 files = [
-    {file = "annotated_types-0.8.0-py3-none-any.whl", hash = "sha256:f072f4d804ea359e4eaf198b1af7a8b0943881a87f31bb764f8bf219bb9419e0"},
-    {file = "annotated_types-0.8.0.tar.gz", hash = "sha256:13b2beaad985e05e2d6407ee4c4f35590b11f8d693a258a561055cac8f64cab7"},
+    {file = "annotated_types-0.9.0-py3-none-any.whl", hash = "sha256:aaec44242fa1ca64010f6ee8b9f5c19108ad9d0ffed1bdf51a6676c639261ed0"},
+    {file = "annotated_types-0.9.0.tar.gz", hash = "sha256:11f17b0eb9a5cfd57c449c85cc6e642cd0f741ed77b0f9edd66b90d1b693aeb4"},
 ]
 
 [[package]]
 name = "anyio"
-version = "4.16.0"
+version = "4.17.0"
 description = "High-level concurrency and networking framework on top of asyncio or Trio"
 optional = false
-python-versions = ">=3.10"
+python-versions = ">=3.11"
 groups = ["main"]
 files = [
-    {file = "anyio-4.16.0-py3-none-any.whl", hash = "sha256:c66ae634e0b8228396b801741beb3294326d4b6102f7bba4041c0dfb58c29026"},
-    {file = "anyio-4.16.0.tar.gz", hash = "sha256:59bb03251907983d1603d27c3087ddb1e93299ea2163adcdba37899a4fb12ffb"},
+    {file = "anyio-4.17.0-py3-none-any.whl", hash = "sha256:211f4001d0faeb9c51acbb0555f063aa074a1b19f93ae577af258c1a4b6db765"},
+    {file = "anyio-4.17.0.tar.gz", hash = "sha256:2515199c94f945303809de7ec0437b677bee5d6e3900542e3b2d3c437aa39a87"},
 ]
 
 [package.dependencies]
@@ -120,23 +120,9 @@ description = "An abstract syntax tree for Python with inference support."
 optional = false
 python-versions = ">=3.11.0"
 groups = ["dev"]
-markers = "python_version == \"3.10\""
 files = [
     {file = "astroid-4.4.2-py3-none-any.whl", hash = "sha256:ff895afa519262752645258412e93385c752a0d64409ebdb597ccd57a271fc25"},
     {file = "astroid-4.4.2.tar.gz", hash = "sha256:9766f4ee4294b678dc73455546fc9a6ee403d711629a7a324dd77d61fef12dbe"},
-]
-
-[[package]]
-name = "astroid"
-version = "4.4.0"
-description = "An abstract syntax tree for Python with inference support."
-optional = false
-python-versions = ">=3.11.0"
-groups = ["dev"]
-markers = "python_version >= \"3.11\""
-files = [
-    {file = "astroid-4.4.0-py3-none-any.whl", hash = "sha256:0bd494e22eacc286a3bf37cc3b3e61bc99adc5c05dbf510c86fb66ef3d6ef74d"},
-    {file = "astroid-4.4.0.tar.gz", hash = "sha256:71209faedbcdf7e1dac69e371fcc243bc17fbed08c605e6578bb706bb8408b6a"},
 ]
 
 [[package]]
@@ -395,52 +381,14 @@ files = [
 
 [[package]]
 name = "configupdater"
-<<<<<<< HEAD
-version = "3.2"
-description = "Parser like ConfigParser but for updating configuration files"
-optional = false
-python-versions = ">=3.6"
-groups = ["main"]
-markers = "python_version == \"3.10\""
-files = [
-    {file = "ConfigUpdater-3.2-py2.py3-none-any.whl", hash = "sha256:0f65a041627d7693840b4dd743581db4c441c97195298a29d075f91b79539df2"},
-    {file = "ConfigUpdater-3.2.tar.gz", hash = "sha256:9fdac53831c1b062929bf398b649b87ca30e7f1a735f3fbf482072804106306b"},
-]
-
-[package.extras]
-testing = ["flake8", "pytest", "pytest-cov", "pytest-randomly", "pytest-xdist", "sphinx"]
-
-[[package]]
-name = "configupdater"
-version = "4.2"
-||||||| parent of 84bf8ef (Raise the minimal Python version to 3.11, required by pylint 4.2)
-version = "3.2"
-description = "Parser like ConfigParser but for updating configuration files"
-optional = false
-python-versions = ">=3.6"
-groups = ["main"]
-markers = "python_version == \"3.10\""
-files = [
-    {file = "ConfigUpdater-3.2-py2.py3-none-any.whl", hash = "sha256:0f65a041627d7693840b4dd743581db4c441c97195298a29d075f91b79539df2"},
-    {file = "ConfigUpdater-3.2.tar.gz", hash = "sha256:9fdac53831c1b062929bf398b649b87ca30e7f1a735f3fbf482072804106306b"},
-]
-
-[package.extras]
-testing = ["flake8", "pytest", "pytest-cov", "pytest-randomly", "pytest-xdist", "sphinx"]
-
-[[package]]
-name = "configupdater"
-version = "4.1.1"
-=======
-version = "4.1.1"
->>>>>>> 84bf8ef (Raise the minimal Python version to 3.11, required by pylint 4.2)
+version = "4.3"
 description = "Parser like ConfigParser but for updating configuration files"
 optional = false
 python-versions = ">=3.11"
 groups = ["main"]
 files = [
-    {file = "configupdater-4.2-py3-none-any.whl", hash = "sha256:20d8803f61bee61bee7120450ce21f57a7536ae3ce10e773f427191c09cd88e4"},
-    {file = "configupdater-4.2.tar.gz", hash = "sha256:b1ae72b09870365a00fc89068d233404ead65b9cf90b75ea2198408fe24b4a76"},
+    {file = "configupdater-4.3-py3-none-any.whl", hash = "sha256:a1e0aa7703844a48cfb3d22c11f4ad5350ce2f113b91a35ff105340dcfd6b09a"},
+    {file = "configupdater-4.3.tar.gz", hash = "sha256:8adca5924f1f26c74ae39ab99edd36fa69157daab696de21f4ef3ac08bfb7bbd"},
 ]
 
 [[package]]
@@ -556,44 +504,44 @@ jwt = ["pyjwt[crypto] (>=2.4.0,<3.0.0)"]
 
 [[package]]
 name = "githubkit-schemas"
-version = "26.12.24"
+version = "26.12.30"
 description = "GitHub Schemas for GitHubKit"
 optional = false
 python-versions = "<4.0,>=3.10"
 groups = ["main"]
 files = [
-    {file = "githubkit_schemas-26.12.24-py3-none-any.whl", hash = "sha256:2767de0927427a00e45ff537037dee599c25c1f5ab2a630c67944a12f6bc76be"},
-    {file = "githubkit_schemas-26.12.24.tar.gz", hash = "sha256:812557d3b8ac187970057e4455291c83579d1f435610d978a85b88b95f9ffce0"},
+    {file = "githubkit_schemas-26.12.30-py3-none-any.whl", hash = "sha256:82a2eddadafb1c18628d30d0ec99268138a1025ff66f3b8facdabeb2878ac882"},
+    {file = "githubkit_schemas-26.12.30.tar.gz", hash = "sha256:40e934fbb2f8494869727e3a382fcf593f49225bb173270629d496009f6281bc"},
 ]
 
 [package.dependencies]
 githubkit = ">=0.16.0"
-githubkit-schemas-2026-03-10 = "26.12.24"
+githubkit-schemas-2026-03-10 = "26.12.30"
 
 [package.extras]
-2022-11-28 = ["githubkit-schemas-2022-11-28 (==26.12.24)"]
-2026-03-10 = ["githubkit-schemas-2026-03-10 (==26.12.24)"]
-all = ["githubkit-schemas-2022-11-28 (==26.12.24)", "githubkit-schemas-2026-03-10 (==26.12.24)", "githubkit-schemas-ghec-2022-11-28 (==26.12.24)", "githubkit-schemas-ghec-2026-03-10 (==26.12.24)"]
-all-gh = ["githubkit-schemas-2022-11-28 (==26.12.24)", "githubkit-schemas-2026-03-10 (==26.12.24)"]
-all-ghec = ["githubkit-schemas-ghec-2022-11-28 (==26.12.24)", "githubkit-schemas-ghec-2026-03-10 (==26.12.24)"]
-ghec = ["githubkit-schemas-ghec-2026-03-10 (==26.12.24)"]
-ghec-2022-11-28 = ["githubkit-schemas-ghec-2022-11-28 (==26.12.24)"]
-ghec-2026-03-10 = ["githubkit-schemas-ghec-2026-03-10 (==26.12.24)"]
+2022-11-28 = ["githubkit-schemas-2022-11-28 (==26.12.30)"]
+2026-03-10 = ["githubkit-schemas-2026-03-10 (==26.12.30)"]
+all = ["githubkit-schemas-2022-11-28 (==26.12.30)", "githubkit-schemas-2026-03-10 (==26.12.30)", "githubkit-schemas-ghec-2022-11-28 (==26.12.30)", "githubkit-schemas-ghec-2026-03-10 (==26.12.30)"]
+all-gh = ["githubkit-schemas-2022-11-28 (==26.12.30)", "githubkit-schemas-2026-03-10 (==26.12.30)"]
+all-ghec = ["githubkit-schemas-ghec-2022-11-28 (==26.12.30)", "githubkit-schemas-ghec-2026-03-10 (==26.12.30)"]
+ghec = ["githubkit-schemas-ghec-2026-03-10 (==26.12.30)"]
+ghec-2022-11-28 = ["githubkit-schemas-ghec-2022-11-28 (==26.12.30)"]
+ghec-2026-03-10 = ["githubkit-schemas-ghec-2026-03-10 (==26.12.30)"]
 
 [[package]]
 name = "githubkit-schemas-2026-03-10"
-version = "26.12.24"
+version = "26.12.30"
 description = "GitHub Schemas for GitHubKit"
 optional = false
 python-versions = "<4.0,>=3.10"
 groups = ["main"]
 files = [
-    {file = "githubkit_schemas_2026_03_10-26.12.24-py3-none-any.whl", hash = "sha256:f25e6c5e806efca0487958b9d2d9045488e1421c2622ccc74fcbbfab823be26f"},
-    {file = "githubkit_schemas_2026_03_10-26.12.24.tar.gz", hash = "sha256:4b36aaff1ee15d892a01c3d5a77cb219824489dd591c6496d4e7aa10c56fbf41"},
+    {file = "githubkit_schemas_2026_03_10-26.12.30-py3-none-any.whl", hash = "sha256:4fe7ce00b9932f825c195eb84fb2cd485974a06bcade11aa8a78c9d4015c80f5"},
+    {file = "githubkit_schemas_2026_03_10-26.12.30.tar.gz", hash = "sha256:f026ce3a86e0161b70049ea7aec6b92fe4e2f4c58f03be5ba947100f07e13e8a"},
 ]
 
 [package.dependencies]
-githubkit-schemas = "26.12.24"
+githubkit-schemas = "26.12.30"
 
 [[package]]
 name = "h11"
@@ -766,14 +714,14 @@ colors = ["colorama"]
 
 [[package]]
 name = "json5"
-version = "0.17.3"
+version = "0.18.0"
 description = "A Python implementation of the JSON5 data format."
 optional = false
 python-versions = ">=3.8.0"
 groups = ["main"]
 files = [
-    {file = "json5-0.17.3-py3-none-any.whl", hash = "sha256:2c8b22a893c35cd6a3c5ccbf1dd1c7d02c25dc1b5897fea658f9bf08c2e05f9a"},
-    {file = "json5-0.17.3.tar.gz", hash = "sha256:8d0278ad34ebaa9c3af76d9519274811830224a2d1cd5af156dbd067f461b8a4"},
+    {file = "json5-0.18.0-py3-none-any.whl", hash = "sha256:7f79a2e2a37c4745dda5441f3b5fdee4eab6b127535a77878948921717c594ce"},
+    {file = "json5-0.18.0.tar.gz", hash = "sha256:56bce625b9ca9d43e11ca661161e0ef692103e8eb777dba1afb4779d951bad3c"},
 ]
 
 [[package]]
@@ -915,47 +863,7 @@ mypy_extensions = ">=1.2.0"
 
 [[package]]
 name = "markdown"
-<<<<<<< HEAD
-version = "3.10.3"
-description = "Python implementation of John Gruber's Markdown."
-optional = false
-python-versions = ">=3.10"
-groups = ["main"]
-markers = "python_version == \"3.10\""
-files = [
-    {file = "markdown-3.10.3-py3-none-any.whl", hash = "sha256:fa6c92a00a4a3c98b22728c64a935ae1928250ae65058a6ded814d2cc29a4cea"},
-    {file = "markdown-3.10.3.tar.gz", hash = "sha256:3589362618f743188b4d955b874402bc814f4f83f544dc207719f4baa7d9c45f"},
-]
-
-[package.extras]
-docs = ["mdx_gh_links (>=0.2)", "mkdocs (>=1.6)", "mkdocs-gen-files", "mkdocs-literate-nav", "mkdocs-nature (>=0.6)", "mkdocs-section-index", "mkdocstrings[python] (>=0.28.3)"]
-testing = ["coverage", "pyyaml"]
-
-[[package]]
-name = "markdown"
 version = "3.11.5"
-||||||| parent of 84bf8ef (Raise the minimal Python version to 3.11, required by pylint 4.2)
-version = "3.10.3"
-description = "Python implementation of John Gruber's Markdown."
-optional = false
-python-versions = ">=3.10"
-groups = ["main"]
-markers = "python_version == \"3.10\""
-files = [
-    {file = "markdown-3.10.3-py3-none-any.whl", hash = "sha256:fa6c92a00a4a3c98b22728c64a935ae1928250ae65058a6ded814d2cc29a4cea"},
-    {file = "markdown-3.10.3.tar.gz", hash = "sha256:3589362618f743188b4d955b874402bc814f4f83f544dc207719f4baa7d9c45f"},
-]
-
-[package.extras]
-docs = ["mdx_gh_links (>=0.2)", "mkdocs (>=1.6)", "mkdocs-gen-files", "mkdocs-literate-nav", "mkdocs-nature (>=0.6)", "mkdocs-section-index", "mkdocstrings[python] (>=0.28.3)"]
-testing = ["coverage", "pyyaml"]
-
-[[package]]
-name = "markdown"
-version = "3.11.3"
-=======
-version = "3.11.3"
->>>>>>> 84bf8ef (Raise the minimal Python version to 3.11, required by pylint 4.2)
 description = "Python implementation of John Gruber's Markdown."
 optional = false
 python-versions = ">=3.11"
@@ -1281,39 +1189,7 @@ flake8-polyfill = ">=1.0.2,<2"
 
 [[package]]
 name = "platformdirs"
-<<<<<<< HEAD
-version = "4.12.4"
-description = "A small Python package for determining appropriate platform-specific dirs, e.g. a `user data dir`."
-optional = false
-python-versions = ">=3.10"
-groups = ["dev"]
-markers = "python_version == \"3.10\""
-files = [
-    {file = "platformdirs-4.12.4-py3-none-any.whl", hash = "sha256:78bfb9db2a8471ed7eebe3c3c932da413911042994e699b384fbb4493fa872d7"},
-    {file = "platformdirs-4.12.4.tar.gz", hash = "sha256:63743c02414e755de4e31b8f68125c1407495b86c5a006e203c01ff8b9924250"},
-]
-
-[[package]]
-name = "platformdirs"
 version = "4.16.0"
-||||||| parent of 84bf8ef (Raise the minimal Python version to 3.11, required by pylint 4.2)
-version = "4.12.4"
-description = "A small Python package for determining appropriate platform-specific dirs, e.g. a `user data dir`."
-optional = false
-python-versions = ">=3.10"
-groups = ["dev"]
-markers = "python_version == \"3.10\""
-files = [
-    {file = "platformdirs-4.12.4-py3-none-any.whl", hash = "sha256:78bfb9db2a8471ed7eebe3c3c932da413911042994e699b384fbb4493fa872d7"},
-    {file = "platformdirs-4.12.4.tar.gz", hash = "sha256:63743c02414e755de4e31b8f68125c1407495b86c5a006e203c01ff8b9924250"},
-]
-
-[[package]]
-name = "platformdirs"
-version = "4.14.8"
-=======
-version = "4.14.8"
->>>>>>> 84bf8ef (Raise the minimal Python version to 3.11, required by pylint 4.2)
 description = "A small Python package for determining appropriate platform-specific dirs, e.g. a `user data dir`."
 optional = false
 python-versions = ">=3.11"
@@ -1947,28 +1823,11 @@ markdown = ">=3,<4"
 
 [[package]]
 name = "semver"
-version = "3.2.1"
-description = "Python helper for Semantic Versioning (https://semver.org)"
-optional = false
-python-versions = ">=3.10"
-groups = ["dev"]
-markers = "python_version == \"3.10\""
-files = [
-    {file = "semver-3.2.1-py3-none-any.whl", hash = "sha256:51f2a9e3d7104549ee62a6e8951a9bcec81d4b9b99b4525b268ce2d42f137278"},
-    {file = "semver-3.2.1.tar.gz", hash = "sha256:0758c6e930eaa92d1fa6522cdfaed9f1d7d960e969e690a9438bbcf87fbe8cde"},
-]
-
-[package.extras]
-native = ["fast-semver-rs-backend (>=0.1.1) ; platform_python_implementation == \"CPython\""]
-
-[[package]]
-name = "semver"
 version = "3.2.2"
 description = "Python helper for Semantic Versioning (https://semver.org)"
 optional = false
 python-versions = ">=3.11"
 groups = ["dev"]
-markers = "python_version >= \"3.11\""
 files = [
     {file = "semver-3.2.2-py3-none-any.whl", hash = "sha256:7ae23e812c4c274ddc842d5a4283b24d0da11418c2957ffb0c29220c4c36012c"},
     {file = "semver-3.2.2.tar.gz", hash = "sha256:ac792a1e542488942e6f13c86a5357c32aa2563a7c5f40b05fd5ff6ef6049dc1"},
@@ -2120,13 +1979,5 @@ zstd = ["backports-zstd (>=1.0.0) ; python_version < \"3.14\""]
 
 [metadata]
 lock-version = "2.1"
-<<<<<<< HEAD
-python-versions = ">=3.10,<4.0"
-content-hash = "404dd4c1179db9f1342d0ce620a75e51993254fed25727a8265c1fd20b7a4935"
-||||||| parent of 84bf8ef (Raise the minimal Python version to 3.11, required by pylint 4.2)
-python-versions = ">=3.10,<4.0"
-content-hash = "0f48f77e1e6f736db5ddac3bf589486dc865be585998e3014df53cf9a0f2f60a"
-=======
 python-versions = ">=3.11,<4.0"
-content-hash = "1b09bfae8a65f951d54f099c05e8f88ce86506fbbc4786aee0ca41e0d7c80297"
->>>>>>> 84bf8ef (Raise the minimal Python version to 3.11, required by pylint 4.2)
+content-hash = "702faaa8d449f543af98e5a0ecd87fd7753fbcde843dac0bd6fe570721fcc30d"
